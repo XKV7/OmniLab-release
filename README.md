@@ -1,0 +1,86 @@
+# OmniLab
+
+OmniLab은 Windows에서 실행하는 3D 가상 과학 실험실입니다.\
+실험실을 걸어 다니며 기구를 조작하고, 변인을 바꿔 측정값과 그래프를 비교할 수 있습니다.\
+가이드 실험을 따라가거나 자유 실험 작업대에서 기구와 시약을 조합해 볼 수 있습니다.
+
+## 스크린샷
+
+| 로비와 실험 찾기 | 실험대와 측정 그래프 |
+| --- | --- |
+| _스크린샷 추가 예정_ | _스크린샷 추가 예정_ |
+
+## 다운로드
+
+1. 이 GitHub 저장소의 **Releases**에서 **v1.0** 릴리스를 엽니다.
+2. **Assets**에서 Windows x64 설치 파일(`*-setup.exe`) 또는 포터블 ZIP(`*-portable.zip`)을 받습니다.
+3. 릴리스에 SHA-256이 게시되어 있으면 실행 전에 PowerShell에서 `Get-FileHash -Algorithm SHA256`에 다운로드한 파일 경로를 전달해 결과를 대조합니다.
+
+[릴리스 노트](RELEASE_NOTES_v1.0.md)
+
+## 최소 사양
+
+| 항목 | 사양 |
+| --- | --- |
+| 운영체제 | Windows 10 또는 11, 64비트 |
+| 그래픽 | DirectX 11 지원 |
+| 메모리 | RAM 8GB 권장 |
+
+## 설치 방법
+
+1. 다운로드한 `*-setup.exe`를 엽니다.
+2. **Windows의 PC 보호** 창이 뜨면 공식 GitHub 릴리스에서 받은 파일인지 먼저 확인합니다. 학교나 기관 PC에서는 관리자에게 설치 승인을 받습니다. 출처나 파일을 확인할 수 없으면 창을 닫습니다.
+3. 공식 파일을 확인했고 설치가 허용되어 있으면 **추가 정보 → 실행**을 선택합니다. 기관 정책으로 실행이 제한되면 관리자에게 문의합니다.
+4. 설치 마법사에서 설치 위치를 선택하고 설치를 완료합니다.
+5. 시작 메뉴에서 **OmniLab**을 실행합니다.
+
+[Microsoft Defender SmartScreen 안내](https://learn.microsoft.com/ko-kr/windows/security/operating-system-security/virus-and-threat-protection/microsoft-defender-smartscreen/)
+
+### 포터블 버전
+
+1. `*-portable.zip`을 마우스 오른쪽 버튼으로 클릭해 **모두 압축 풀기**를 선택합니다.
+2. 압축을 푼 폴더에서 **OmniLab 실행.bat**을 엽니다. 실행 파일과 함께 풀린 데이터 폴더는 같은 위치에 둡니다.
+3. 그래픽이 깨지거나 실행이 느리면 같은 폴더에서 **OmniLab 안전 모드로 실행.bat**을 엽니다.
+
+### 안전 모드 바로가기
+
+설치형은 시작 메뉴와 바탕화면에 **OmniLab (안전 모드)** 바로가기를 만듭니다. 그래픽 품질을 **최저**로 적용하고 1280×720 창으로 실행합니다. 안전 모드에서 적용한 최저 품질은 설정에 저장되지 않습니다.
+
+## 조작키
+
+| 조작 | 동작 |
+| --- | --- |
+| W / A / S / D | 앞 / 왼쪽 / 뒤 / 오른쪽 이동 |
+| 마우스 | 시점 돌리기 |
+| E | 조준한 실험대·문·게시판·기구 사용 또는 실험대에서 나오기 |
+| 도구함을 바라보고 E | 자유 실험 작업대의 도구함 탭을 열어 장비 선택 |
+| F3 | 성능 표시 전환(한 줄 → 자세히 → 끔) |
+| F5 | 투어에서 현재 실험을 처음 상태로 되돌리고 자동 조작 정지 |
+| F6 | 현재 투어 지점 다시 시작 |
+| F7 / F8 | 이전 / 다음 투어 지점 |
+| F9 | 투어 자동 재생 / 발표자 조작 전환 |
+| Esc | 투어 종료 또는 일반 플레이에서 일시정지 |
+
+## 실험실
+
+- 역학실
+- 전기·자기실
+- 빛·소리실
+- 지구과학실
+- 화학실
+- 생물실
+- 현대 물리실
+- 지구·우주실
+
+로비의 **실험 찾기 · 현상 지도** 게시판에서 이름이나 현상으로 실험을 찾을 수 있습니다. 야외 해안 마을에서는 관측 장비를 사용할 수 있습니다.
+
+## 크레딧과 라이선스
+
+- 실험실 일부 텍스처와 HDRI는 Poly Haven 및 ambientCG, 일부 효과음은 Freesound와 Kenney에서 가져왔으며 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)을 따릅니다.
+- 지구 지도 **Blue Marble Next Generation**의 출처는 NASA Earth Observatory, Reto Stöckli(NASA Goddard Space Flight Center)입니다. 미국 퍼블릭 도메인 자료를 2048×1024로 축소해 사용했습니다. [NASA 원본](https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/)
+- 별 목록은 **HYG Database v4.1**, **David Nash / Astronexus**의 자료를 사용합니다. 태양을 제외하고 시등급 3 이하인 별 179개의 이름·별자리·J2000 적경·적위·등급을 추려 앱의 별 목록으로 변환했습니다. 파생 목록에도 CC BY-SA 4.0을 적용합니다. [HYG 원본](https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- Noto Sans KR, Noto Sans Math, Noto Sans는 SIL Open Font License 1.1을 따릅니다. 세부 출처와 구성 요소별 고지는 앱의 크레딧 화면과 배포본의 `Licenses` 폴더에 있습니다.
+
+## 문의
+
+이 GitHub 저장소의 **Issues**에 오류나 개선 의견을 남겨 주세요. 앱 버전, Windows 버전, 문제가 발생한 실험과 재현 순서를 적어 주시면 확인에 도움이 됩니다.
