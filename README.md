@@ -6,15 +6,19 @@ OmniLab은 Windows에서 실행하는 3D 가상 과학 실험실입니다.\
 
 ## 스크린샷
 
-| 로비와 실험 찾기 | 실험대와 측정 그래프 |
-| --- | --- |
-| _스크린샷 추가 예정_ | _스크린샷 추가 예정_ |
+| 로비 | 역학실 단진자(측정 그래프) | 지구과학실 계절 변화(지구본 낮·밤) |
+| --- | --- | --- |
+| ![로비](docs/images/lobby.jpg) | ![단진자](docs/images/pendulum.jpg) | ![계절의 변화](docs/images/seasons.jpg) |
 
 ## 다운로드
 
-1. 이 GitHub 저장소의 **Releases**에서 **v1.0** 릴리스를 엽니다.
-2. **Assets**에서 Windows x64 설치 파일(`*-setup.exe`) 또는 포터블 ZIP(`*-portable.zip`)을 받습니다.
-3. 릴리스에 SHA-256이 게시되어 있으면 실행 전에 PowerShell에서 `Get-FileHash -Algorithm SHA256`에 다운로드한 파일 경로를 전달해 결과를 대조합니다.
+**최신 릴리스: [v1.0.0 다운로드](https://github.com/XKV7/OmniLab-release/releases/tag/v1.0.0)**
+
+1. 위 링크(또는 이 저장소의 **Releases**)에서 **v1.0.0** 릴리스를 엽니다.
+2. **Assets**에서 둘 중 하나를 받습니다.
+   - 설치형 `OmniLab-1.0.0-win-x64-setup.exe`(약 77 MB)
+   - 포터블 `OmniLab-1.0.0-win-x64-portable.zip`(약 97 MB)
+3. 실행하기 전에 PowerShell에서 `Get-FileHash -Algorithm SHA256 <받은 파일 경로>`를 실행합니다. 결과가 릴리스 노트의 SHA-256 값과 같은지 확인합니다.
 
 [릴리스 노트](RELEASE_NOTES_v1.0.md)
 
@@ -77,9 +81,12 @@ OmniLab은 Windows에서 실행하는 3D 가상 과학 실험실입니다.\
 ## 크레딧과 라이선스
 
 - 실험실 일부 텍스처와 HDRI는 Poly Haven 및 ambientCG, 일부 효과음은 Freesound와 Kenney에서 가져왔으며 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)을 따릅니다.
-- 지구 지도 **Blue Marble Next Generation**의 출처는 NASA Earth Observatory, Reto Stöckli(NASA Goddard Space Flight Center)입니다. 미국 퍼블릭 도메인 자료를 2048×1024로 축소해 사용했습니다. [NASA 원본](https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/)
+- 지구 낮 지도 **Blue Marble Next Generation**의 출처는 NASA Earth Observatory, Reto Stöckli(NASA Goddard Space Flight Center)입니다. 미국 퍼블릭 도메인 자료를 2048×1024로 축소해 사용했습니다. [NASA 원본](https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/)
+- 지구 밤 지도(도시 불빛) **Black Marble 2016 Color**의 출처는 NASA Earth Observatory(Suomi NPP VIIRS 자료)입니다. 미국 퍼블릭 도메인 자료를 2048×1024로 축소해 지구본의 밤 쪽에 사용했습니다. [NASA 원본](https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/)
 - 별 목록은 **HYG Database v4.1**, **David Nash / Astronexus**의 자료를 사용합니다. 태양을 제외하고 시등급 3 이하인 별 179개의 이름·별자리·J2000 적경·적위·등급을 추려 앱의 별 목록으로 변환했습니다. 파생 목록에도 CC BY-SA 4.0을 적용합니다. [HYG 원본](https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 - Noto Sans KR, Noto Sans Math, Noto Sans는 SIL Open Font License 1.1을 따릅니다. 세부 출처와 구성 요소별 고지는 앱의 크레딧 화면과 배포본의 `Licenses` 폴더에 있습니다.
+
+이 저장소에는 배포 문서와 스크린샷만 있습니다. 앱 실행 파일은 릴리스 Assets로만 배포합니다.
 
 ## 문의
 
