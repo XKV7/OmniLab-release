@@ -12,15 +12,15 @@ OmniLab은 Windows에서 실행하는 3D 가상 과학 실험실입니다.\
 
 ## 다운로드
 
-**최신 릴리스: [v1.0.0 다운로드](https://github.com/XKV7/OmniLab-release/releases/tag/v1.0.0)**
+**최신 릴리스: [v1.1.0 다운로드](https://github.com/XKV7/OmniLab-release/releases/tag/v1.1.0)**
 
-1. 위 링크(또는 이 저장소의 **Releases**)에서 **v1.0.0** 릴리스를 엽니다.
+1. 위 링크(또는 이 저장소의 **Releases**)에서 **v1.1.0** 릴리스를 엽니다.
 2. **Assets**에서 둘 중 하나를 받습니다.
-   - 설치형 `OmniLab-1.0.0-win-x64-setup.exe`(약 77 MB)
-   - 포터블 `OmniLab-1.0.0-win-x64-portable.zip`(약 97 MB)
+   - 설치형 `OmniLab-1.1.0-win-x64-setup.exe`(약 79 MB)
+   - 포터블 `OmniLab-1.1.0-win-x64-portable.zip`(약 100 MB)
 3. 실행하기 전에 PowerShell에서 `Get-FileHash -Algorithm SHA256 <받은 파일 경로>`를 실행합니다. 결과가 릴리스 노트의 SHA-256 값과 같은지 확인합니다.
 
-[릴리스 노트](RELEASE_NOTES_v1.0.md)
+[v1.1.0 릴리스 노트](RELEASE_NOTES_v1.1.md) · [v1.0 릴리스 노트](RELEASE_NOTES_v1.0.md)
 
 ## 최소 사양
 
@@ -57,6 +57,11 @@ OmniLab은 Windows에서 실행하는 3D 가상 과학 실험실입니다.\
 | W / A / S / D | 앞 / 왼쪽 / 뒤 / 오른쪽 이동 |
 | 마우스 | 시점 돌리기 |
 | E | 조준한 실험대·문·게시판·기구 사용 또는 실험대에서 나오기 |
+| I 또는 Tab | 인벤토리(장비·시약 꺼내기, v1.1.0) |
+| 1 ~ 9 | 핫바 칸 고르기 → 상판 클릭으로 놓기 |
+| F / F 길게 | 가리킨 장비의 기본 동작 / 원형 메뉴 |
+| Q | 가리킨 장비의 연결 풀기 |
+| Ctrl+Z / Ctrl+Y | 작업대 되돌리기 / 다시 하기 |
 | 도구함을 바라보고 E | 자유 실험 작업대의 도구함 탭을 열어 장비 선택 |
 | F3 | 성능 표시 전환(한 줄 → 자세히 → 끔) |
 | F5 | 투어에서 현재 실험을 처음 상태로 되돌리고 자동 조작 정지 |
@@ -85,6 +90,13 @@ OmniLab은 Windows에서 실행하는 3D 가상 과학 실험실입니다.\
 - 지구 밤 지도(도시 불빛) **Black Marble 2016 Color**의 출처는 NASA Earth Observatory(Suomi NPP VIIRS 자료)입니다. 미국 퍼블릭 도메인 자료를 2048×1024로 축소해 지구본의 밤 쪽에 사용했습니다. [NASA 원본](https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/)
 - 별 목록은 **HYG Database v4.1**, **David Nash / Astronexus**의 자료를 사용합니다. 태양을 제외하고 시등급 3 이하인 별 179개의 이름·별자리·J2000 적경·적위·등급을 추려 앱의 별 목록으로 변환했습니다. 파생 목록에도 CC BY-SA 4.0을 적용합니다. [HYG 원본](https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 - Noto Sans KR, Noto Sans Math, Noto Sans는 SIL Open Font License 1.1을 따릅니다. 세부 출처와 구성 요소별 고지는 앱의 크레딧 화면과 배포본의 `Licenses` 폴더에 있습니다.
+
+### 라이선스·출처 전체 문서
+
+- [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md): 그래픽·효과음·글꼴·Unity 패키지 등 제3자 구성 요소의 저작자·라이선스·고지입니다.
+- [DATA_SOURCES.md](DATA_SOURCES.md): 물성·반응·천문 등 과학 자료의 출처와 엔진별 검증 기준입니다.
+- [LICENSES](LICENSES/): 라이선스 원문입니다(OFL 1.1, CC BY-SA 4.0, Apache 2.0, Unity 패키지 고지 등).
+- 앱에서는 **메뉴 → 크레딧 → 라이선스·출처** 탭에서 볼 수 있습니다. 다음 릴리스부터는 설치 폴더와 포터블 폴더에도 같은 문서가 들어갑니다.
 
 이 저장소에는 배포 문서와 스크린샷만 있습니다. 앱 실행 파일은 릴리스 Assets로만 배포합니다.
 
