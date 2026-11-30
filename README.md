@@ -12,15 +12,15 @@ OmniLab은 Windows에서 실행하는 3D 가상 과학 실험실입니다.\
 
 ## 다운로드
 
-**최신 릴리스: [v1.1.0 다운로드](https://github.com/XKV7/OmniLab-release/releases/tag/v1.1.0)**
+**최신 릴리스: [v1.2.0 다운로드](https://github.com/XKV7/OmniLab-release/releases/tag/v1.2.0)**
 
-1. 위 링크(또는 이 저장소의 **Releases**)에서 **v1.1.0** 릴리스를 엽니다.
+1. 위 링크(또는 이 저장소의 **Releases**)에서 **v1.2.0** 릴리스를 엽니다.
 2. **Assets**에서 둘 중 하나를 받습니다.
-   - 설치형 `OmniLab-1.1.0-win-x64-setup.exe`(약 79 MB)
-   - 포터블 `OmniLab-1.1.0-win-x64-portable.zip`(약 100 MB)
+   - 설치형 `OmniLab-1.2.0-win-x64-setup.exe`(약 79 MB)
+   - 포터블 `OmniLab-1.2.0-win-x64-portable.zip`(약 100 MB)
 3. 실행하기 전에 PowerShell에서 `Get-FileHash -Algorithm SHA256 <받은 파일 경로>`를 실행합니다. 결과가 릴리스 노트의 SHA-256 값과 같은지 확인합니다.
 
-[v1.1.0 릴리스 노트](RELEASE_NOTES_v1.1.md) · [v1.0 릴리스 노트](RELEASE_NOTES_v1.0.md)
+[v1.2.0 릴리스 노트](RELEASE_NOTES_v1.2.md) · [v1.1.0 릴리스 노트](RELEASE_NOTES_v1.1.md) · [v1.0 릴리스 노트](RELEASE_NOTES_v1.0.md)
 
 ## 최소 사양
 
@@ -96,7 +96,7 @@ OmniLab은 Windows에서 실행하는 3D 가상 과학 실험실입니다.\
 - [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md): 그래픽·효과음·글꼴·Unity 패키지 등 제3자 구성 요소의 저작자·라이선스·고지입니다.
 - [DATA_SOURCES.md](DATA_SOURCES.md): 물성·반응·천문 등 과학 자료의 출처와 엔진별 검증 기준입니다.
 - [LICENSES](LICENSES/): 라이선스 원문입니다(OFL 1.1, CC BY-SA 4.0, Apache 2.0, Unity 패키지 고지 등).
-- 앱에서는 **메뉴 → 크레딧 → 라이선스·출처** 탭에서 볼 수 있습니다. 다음 릴리스부터는 설치 폴더와 포터블 폴더에도 같은 문서가 들어갑니다.
+- 앱에서는 **메뉴 → 크레딧 → 라이선스·출처** 탭에서 볼 수 있습니다. v1.2.0부터는 설치 폴더와 포터블 폴더에도 같은 문서가 들어갑니다.
 
 이 저장소에는 배포 문서와 스크린샷만 있습니다. 앱 실행 파일은 릴리스 Assets로만 배포합니다.
 

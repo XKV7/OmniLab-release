@@ -111,3 +111,24 @@
 | Genetics | 멘델 분리·독립 유전 비율 | [GeneticsEngineTests](Assets/OmniLab/Tests/EditMode/GeneticsEngineTests.cs) · 정적 선언 9개 |
 | Life | 삼투·효소·개체군·유전 빈도 | [life_sciences.json](Docs/Prep/stage8h/reference_cases/life_sciences.json) · 121개 |
 | Life2 | 세포 분열·유전 카드·생리·전기영동 | [life2.json](Docs/Prep/stage8m/reference_cases/life2.json) · 40개 |
+
+## 기체 시약·유기·생화학 경로(9-B)
+
+| 자료·이론 | 적용 | 출처 |
+| --- | --- | --- |
+| R. Sander, Compilation of Henry's law constants (version 4.0) for water as solvent, Atmos. Chem. Phys. 15, 4399–4981 (2015) | 기체 7종 헨리 상수(불어넣기 포화·수상 치환 모이는 비율·암모니아 분수) | <https://doi.org/10.5194/acp-15-4399-2015> |
+| CRC Handbook of Chemistry and Physics 97판 / NIST Chemistry WebBook | 질소·아르곤·헬륨·유지·비누·엿당 물성, 수산화 칼슘 용해도(석회수) | <https://webbook.nist.gov/chemistry/> |
+| Wagman et al.(1982) NBS 화학 열역학 표 | 석회수·탄산·발효·광합성 반응열, 합성 판정 ΔG | (thermo.json과 같은 표) |
+| BRENDA EC 3.2.1.1(α-아밀레이스)·EC 3.2.1.26(인버테이스) | 효소 분자량·Km·최적 pH(교육용 kcat은 추정, 반응 notes) | <https://www.brenda-enzymes.org/> |
+| Goldberg, Tewari et al.(1989) J. Phys. Chem. Ref. Data 18, 809 | 수크로스 가수 분해 반응열 | <https://doi.org/10.1063/1.555831> |
+| Walker(1998) Yeast Physiology and Biotechnology | 효모 발효 속도·최적 온도(효모 = 효소 단위 모형) | Wiley |
+| Benedict(1909) J. Biol. Chem. 5, 485 / Lehninger 7판 | 베네딕트 반응(환원당), 아이오딘-녹말 반응 | — |
+| Fischer 에스터화 평형(K ≈ 4) / Clayden, Organic Chemistry 2판 | 에스터화 정·역 반응, 비누화 | — |
+| 교과서 대표 실험(화학Ⅰ·Ⅱ, 생명과학Ⅰ, 통합과학) | 기체 포집·석회수·암모니아 분수·불씨·녹말 소화·설탕 가수 분해·광합성·발효·에스터화·비누화 실험 구성과 검출 문턱 | — |
+
+| 엔진 | 검증 기준 | 기준표·테스트 수 |
+| --- | --- | --- |
+| Fluid(기체) | 포집 부피 = nRT/P(1 %), 실린더 압력 = nRT/V, 헨리 포화, 보존, 불씨 문턱 | [GasReagentTests](Assets/OmniLab/Tests/EditMode/GasReagentTests.cs) |
+| Reaction(조건·검출) | 조건 빠지면 진행 안 함 + 이유, 효소 초기 속도 = 미카엘리스-멘텐(3 %), 산 가수 분해 = 1차 해석해(2 %), 에스터화 K = 4(5 %), 광합성 ∝ 빛 | [OrganicPathwayTests](Assets/OmniLab/Tests/EditMode/OrganicPathwayTests.cs) |
+| Reaction inference(합성 판정) | 원소 → 포도당·암모니아 = 속도론적으로 막힘(ΔG < 0), ΔG > 0 = 열역학적으로 불가능 | [SynthesisVerdictTests](Assets/OmniLab/Tests/EditMode/SynthesisVerdictTests.cs) |
+| 9-B 실험 10개 | 검증·결정성·스냅샷·핵심 결과 | [Stage9BExperimentsTests](Assets/OmniLab/Tests/EditMode/Stage9BExperimentsTests.cs) |
