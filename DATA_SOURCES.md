@@ -132,3 +132,28 @@
 | Reaction(조건·검출) | 조건 빠지면 진행 안 함 + 이유, 효소 초기 속도 = 미카엘리스-멘텐(3 %), 산 가수 분해 = 1차 해석해(2 %), 에스터화 K = 4(5 %), 광합성 ∝ 빛 | [OrganicPathwayTests](Assets/OmniLab/Tests/EditMode/OrganicPathwayTests.cs) |
 | Reaction inference(합성 판정) | 원소 → 포도당·암모니아 = 속도론적으로 막힘(ΔG < 0), ΔG > 0 = 열역학적으로 불가능 | [SynthesisVerdictTests](Assets/OmniLab/Tests/EditMode/SynthesisVerdictTests.cs) |
 | 9-B 실험 10개 | 검증·결정성·스냅샷·핵심 결과 | [Stage9BExperimentsTests](Assets/OmniLab/Tests/EditMode/Stage9BExperimentsTests.cs) |
+
+## 인체·생리·물질·파동 경계 모형(9-C)
+
+기준값은 아래 공개 자료의 이론식을 모형 가정 아래 Python으로 다시 계산한 값이다(Docs/Prep/stage9c/reference_cases/generate.py). 원문 텍스트·그림·데이터 사본은 넣지 않았다. 박출량·혈관 저항·확산 용량·여과 계수·재흡수율, 고무·복합재 탄성률, 격자면 간격, 반도체 상태 밀도는 교육용 가상 초깃값이다. 확인일 2026-11-30.
+
+| 자료·이론 | 적용 | 출처 |
+| --- | --- | --- |
+| OpenStax Anatomy and Physiology 20.2 혈류·혈압·저항 | 평균 압력차 = 심박출량 × 전신 혈관 저항 | <https://openstax.org/books/anatomy-and-physiology/pages/20-2-blood-flow-blood-pressure-and-resistance> |
+| OpenStax Biology 2e 39.1 기체 교환 | 폐포 산소 교환량 ∝ 분압 차 | <https://openstax.org/books/biology-2e/pages/39-1-systems-of-gas-exchange> |
+| OpenStax Biology 41.2 콩팥 | 여과량 = 여과 계수 × 순여과압, 재흡수·배설 물질 수지 | <https://openstax.org/books/biology/pages/41-2-the-kidneys-and-osmoregulatory-organs> |
+| OpenStax Biology 2e 5.2·5.3 수동·능동 수송 | 촉진 확산 포화식, Na⁺/K⁺ 펌프 3:2 화학량론 | <https://openstax.org/books/biology-2e/pages/5-2-passive-transport> · <https://openstax.org/books/biology-2e/pages/5-3-active-transport> |
+| 섀넌 엔트로피 정의, 린데만 10 % 전달 규칙, 일차 완화(체온 되먹임), 반사 이동 시간 | 다양성 지수·에너지 피라미드·체온·반사 지연 | 교과 정의 |
+| Watson & Crick(1953) Nature 171, 737 | B형 DNA 염기쌍 간격 0.34 nm(나선 길이) | <https://doi.org/10.1038/171737a0> |
+| OpenStax Chemistry 2e 10.6 결정 격자 | 단순·체심·면심 입방 충전율 | <https://openstax.org/books/chemistry-2e/pages/10-6-lattice-structures-in-crystalline-solids> |
+| OpenStax University Physics 3 4.6 X선 회절 | 브래그 조건 mλ = 2d sin θ | <https://openstax.org/books/university-physics-volume-3/pages/4-6-x-ray-diffraction> |
+| Sandia Sierra/SM 네오후크 모형 | 고무 공칭 응력 μ(λ − λ⁻²) | <https://www.sandia.gov/files/sierra/SM_LAME_5_26/main/models/neo_hookean.html> |
+| NIST CODATA 2018 | 볼츠만 상수·전자볼트(진성 반도체 열 활성화 인자) | <https://pml.nist.gov/cuu/pdf/wall_2018.pdf> |
+| OpenStax University Physics 1 16.5 간섭, University Physics 3 4.2 단일 슬릿 | 반사·굴절(스넬)·두 파 간섭·첫 최소 각·가우스 펄스 | <https://openstax.org/books/university-physics-volume-1/pages/16-5-interference-of-waves> · <https://openstax.org/books/university-physics-volume-3/pages/4-2-intensity-in-single-slit-diffraction> |
+
+| 엔진 | 검증 기준 | 기준표·테스트 수 |
+| --- | --- | --- |
+| Life3 | 순환·호흡·여과·막 수송·다양성·체온·반사·피라미드·DNA 길이(상대 1 % 이내, 실제 최대 6.7 × 10⁻¹⁶) | [life3.json](Docs/Prep/stage9c/reference_cases/life3.json) · 100개 |
+| Materials2 | 충전율·브래그 각·고무 응력·혼합 법칙·반도체 활성화 인자 | [materials2.json](Docs/Prep/stage9c/reference_cases/materials2.json) · 50개 |
+| Wave9C | 반사·굴절·간섭·회절·펄스 | [wave9c.json](Docs/Prep/stage9c/reference_cases/wave9c.json) · 50개 |
+| 9-C 실험 20개 | 검증·결정성·스냅샷·가이드 checkpoint | [Stage9CTests](Assets/OmniLab/Tests/EditMode/Stage9CTests.cs) · [EngineDraftExperimentsTests](Assets/OmniLab/Tests/EditMode/EngineDraftExperimentsTests.cs) |
