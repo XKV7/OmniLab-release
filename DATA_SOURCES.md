@@ -244,3 +244,99 @@
 | 9-E 실험 34개 | 검증·결정성·스냅샷·가이드 checkpoint | [EngineDraftExperimentsTests](Assets/OmniLab/Tests/EditMode/EngineDraftExperimentsTests.cs) |
 
 현상 지도 확장 후보 310개(Docs/Prep/stage9e/Map_Expansion.md)는 법칙·필요 데이터·난이도만 적은 목록이다. 아직 계산·데이터를 쓰지 않으므로 출처 행이 없다(구현할 때 현상별로 추가).
+
+## 기본 지도 73개·일상·공학 11개 계측 모형(9-F)
+
+기준값은 아래 공개 자료의 원리·식을 모형 가정 아래 다시 계산한 값이다(Docs/Prep/stage9f/reference_cases/basic.json·expansion.json, 전제는 각 실험 JSON 설명). 원문 텍스트·그림·데이터 사본은 넣지 않았다. 부분 지원 37개는 필요한 관측량 중 일부만 계산하는 좁은 수업 모형이고(예: 대기 열수지는 얼음 면적에 따른 흡수 에너지만, 면적 변화 피드백은 생략), 데이터가 필요한 항목의 입력은 교육용 가상 계측 범위다(실제 관측값으로 읽지 않는다). 확인일 2026-12-01.
+
+| 현상 | 적용 | 출처 |
+| --- | --- | --- |
+| 별의 핵융합 에너지 | 이론식만 참고해 자체 재계산 | [NASA](https://science.nasa.gov/universe/stars/) |
+| 원시별 수축 | 이론식만 참고해 자체 재계산 | [NASA](https://science.nasa.gov/universe/stars/) |
+| 적색거성 팽창 | 이론식만 참고해 자체 재계산 | [NASA](https://science.nasa.gov/universe/stars/) |
+| 별 스펙트럼 분류 | 이론식만 참고해 자체 재계산 | [NASA](https://science.nasa.gov/universe/stars/) |
+| 백색왜성 냉각 | 이론식만 참고해 자체 재계산 | [Oxford University Press(MNRAS)](https://doi.org/10.1093/mnras/112.6.583) |
+| 전선과 강수 | 이론식만 참고해 자체 재계산 | [NOAA National Weather Service](https://www.weather.gov/jetstream/fronts) |
+| 해들리 순환 | 이론식만 참고해 자체 재계산 | [Met Office](https://www.metoffice.gov.uk/weather/learn-about/weather/atmosphere/global-circulation-patterns) |
+| 변성 작용 | 이론식만 참고해 자체 재계산 | [USGS](https://pubs.usgs.gov/gip/collect1/collectgip.html) |
+| 탄소 순환 | 이론식만 참고해 자체 재계산 | [NASA](https://science.nasa.gov/climate-change/faq/) |
+| 구름 형성 | 이론식만 참고해 자체 재계산 | [NASA](https://science.nasa.gov/climate-change/faq/) |
+| 얼음–알베도 되먹임 | 이론식만 참고해 자체 재계산 | [NASA](https://science.nasa.gov/climate-change/faq/) |
+| 궤도 요소와 장기 일사 | 이론식만 참고해 자체 재계산 | [NASA](https://science.nasa.gov/earth/climate-change/milankovitch-orbital-cycles-and-their-role-in-earths-climate/) |
+| 지형성 강수 | 이론식만 참고해 자체 재계산 | [NASA](https://science.nasa.gov/climate-change/faq/) |
+| 해수면 변화 | 이론식만 참고해 자체 재계산 | [NASA](https://science.nasa.gov/climate-change/faq/) |
+| 계절별 지표 열수지 | 이론식만 참고해 자체 재계산 | [NASA](https://science.nasa.gov/climate-change/faq/) |
+| 연안 용승 | 이론식만 참고해 자체 재계산 | [NASA](https://science.nasa.gov/climate-change/faq/) |
+| 세포 내포 | 이론식만 참고해 자체 재계산 | [OpenStax biology-2e](https://openstax.org/books/biology-2e/pages/5-4-bulk-transport) |
+| 세포 소기관의 물질 이동 | 이론식만 참고해 자체 재계산 | [OpenStax biology-2e](https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins) |
+| 생식 격리와 종 분화 | 이론식만 참고해 자체 재계산 | [OpenStax biology-2e](https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species) |
+| 생태 천이 | 이론식만 참고해 자체 재계산 | [OpenStax biology-2e](https://openstax.org/books/biology-2e/pages/45-6-community-ecology) |
+| 전자기파 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-2](https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves) |
+| 강자성체 자화 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-2](https://openstax.org/books/university-physics-volume-2/pages/12-7-magnetism-in-matter) |
+| 줄 열 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-2](https://openstax.org/books/university-physics-volume-2/pages/9-5-electrical-energy-and-power) |
+| 자기 이력 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-2](https://openstax.org/books/university-physics-volume-2/pages/12-7-magnetism-in-matter) |
+| 지구 내부 분화 | 이론식만 참고해 자체 재계산 | [NASA](https://science.nasa.gov/earth/facts/) |
+| 해양 산성화 | 이론식만 참고해 자체 재계산 | [NOAA](https://www.noaa.gov/education/resource-collections/ocean-coasts/ocean-acidification) |
+| 열염 순환 | 이론식만 참고해 자체 재계산 | [NOAA](https://oceanservice.noaa.gov/education/tutorial_currents/05conveyor1.html) |
+| 화학 풍화 | 이론식만 참고해 자체 재계산 | [USGS](https://www.usgs.gov/special-topics/water-science-school/science/erosion-and-weathering) |
+| 습윤 부식 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e/pages/17-6-corrosion) |
+| 충전지 삽입 반응 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e/pages/17-5-batteries-and-fuel-cells) |
+| 염다리 전하 균형 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e/pages/17-2-galvanic-cells) |
+| 능동 수송 | 이론식만 참고해 자체 재계산 | [OpenStax biology-2e](https://openstax.org/books/biology-2e/pages/5-3-active-transport) |
+| 종 다양성 변화 | 이론식만 참고해 자체 재계산 | [Wiley(Bell System Technical Journal)](https://doi.org/10.1002/j.1538-7305.1948.tb01338.x) |
+| 화학 삼투 | 이론식만 참고해 자체 재계산 | [OpenStax biology-2e](https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation) |
+| 경쟁적 효소 저해 | 이론식만 참고해 자체 재계산 | [OpenStax biology-2e](https://openstax.org/books/biology-2e/pages/6-5-enzymes) |
+| 해당 과정 | 이론식만 참고해 자체 재계산 | [OpenStax biology-2e](https://openstax.org/books/biology-2e/pages/7-2-glycolysis) |
+| 화학 시냅스 전달 | 이론식만 참고해 자체 재계산 | [OpenStax biology-2e](https://openstax.org/books/biology-2e/pages/35-2-how-neurons-communicate) |
+| 유기 첨가 반응 | 이론식만 참고해 자체 재계산 | [OpenStax organic-chemistry](https://openstax.org/books/organic-chemistry/pages/7-7-preparing-alkenes-a-preview-of-elimination-reactions) |
+| 흑연–다이아몬드 상전이 | 이론식만 참고해 자체 재계산 | [AGU(Journal of Geophysical Research)](https://doi.org/10.1029/JB085iB12p06930) |
+| 전자 배치 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations) |
+| 수소 결합 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces) |
+| 구조 이성질 현상 | 이론식만 참고해 자체 재계산 | [OpenStax organic-chemistry](https://openstax.org/books/organic-chemistry/pages/3-2-alkanes-and-alkane-isomers) |
+| 금속 결합 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-3](https://openstax.org/books/university-physics-volume-3/pages/9-4-free-electron-model-of-metals) |
+| 원소의 주기적 성질 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-atoms-first-2e](https://openstax.org/books/chemistry-atoms-first-2e/pages/3-5-periodic-variations-in-element-properties) |
+| 동소체 물성 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e/pages/18-4-structure-and-general-properties-of-the-nonmetals) |
+| 거울상 이성질 | 이론식만 참고해 자체 재계산 | [OpenStax organic-chemistry](https://openstax.org/books/organic-chemistry/pages/5-1-enantiomers-and-the-tetrahedral-carbon) |
+| 공유 결합 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding) |
+| 이온 결합 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e/pages/7-1-ionic-bonding) |
+| 분자 구조 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity) |
+| 용매화 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e/pages/11-1-the-dissolution-process) |
+| 공비 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e/pages/10-4-phase-diagrams) |
+| 임계점 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e/pages/10-4-phase-diagrams) |
+| 기체의 석출 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e/pages/10-4-phase-diagrams) |
+| 공정 응고 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e/pages/10-4-phase-diagrams) |
+| 응고 곡선 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e/pages/10-4-phase-diagrams) |
+| 반도체 온도 의존성 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-3](https://openstax.org/books/university-physics-volume-3/pages/9-6-semiconductors-and-doping) |
+| 과냉각 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e/pages/10-4-phase-diagrams) |
+| 초임계 유체 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e/pages/10-4-phase-diagrams) |
+| 삼중점 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e/pages/10-4-phase-diagrams) |
+| 전극 과전압 | 이론식만 참고해 자체 재계산 | [IUPAC Gold Book](https://goldbook.iupac.org/terms/view/B00747) |
+| 전기영동 | 이론식만 참고해 자체 재계산 | [IUPAC Gold Book](https://goldbook.iupac.org/terms/view/E02022) |
+| 연료전지 에너지 변환 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e/pages/17-5-batteries-and-fuel-cells) |
+| 부동태화 | 이론식만 참고해 자체 재계산 | [IUPAC Gold Book](https://goldbook.iupac.org/terms/view/P04448) |
+| 고분자 사슬 형성 | 이론식만 참고해 자체 재계산 | [IUPAC Gold Book](https://goldbook.iupac.org/terms/view/D01600) |
+| 산화환원 적정 | 이론식만 참고해 자체 재계산 | [IUPAC Gold Book](https://goldbook.iupac.org/terms/view/T06387) |
+| 희생 양극 보호 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e/pages/17-6-corrosion) |
+| 휘트스톤 브리지 균형 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-2](https://openstax.org/books/university-physics-volume-2/pages/10-4-electrical-measuring-instruments) |
+| 교차 편광판 사이 중간 편광판 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-3](https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization) |
+| RC 저역 필터 이득 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-2](https://openstax.org/books/university-physics-volume-2/pages/15-3-rlc-series-circuits-with-ac) |
+| 변형 게이지 미세 전압 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-2](https://openstax.org/books/university-physics-volume-2/pages/10-4-electrical-measuring-instruments) |
+| 우주배경복사 | 이론식만 참고해 자체 재계산 | [NASA](https://science.nasa.gov/mission/cobe/) |
+| 형광 | 이론식만 참고해 자체 재계산 | [IUPAC Gold Book](https://goldbook.iupac.org/terms/view/S06031) |
+| 방사성 추적자의 분포 | 이론식만 참고해 자체 재계산 | [U.S. DOE OSTI](https://www.osti.gov/biblio/4388130) |
+| 책장 선반의 중앙 처짐 | 이론식만 참고해 자체 재계산 | [NCEES FE Reference Handbook](https://www.cee.msstate.edu/wp-content/uploads/fe-handbook-10-0-1.pdf#page=144) |
+| 자전거 제동 하중 이동 | 이론식만 참고해 자체 재계산 | [Springer](https://doi.org/10.1007/978-3-030-70712-4) |
+| 플라이휠 에너지 저장 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-1](https://openstax.org/books/university-physics-volume-1/pages/10-4-moment-of-inertia-and-rotational-kinetic-energy) |
+| 기어열 속도비 | 이론식만 참고해 자체 재계산 | [KHK Gears](https://www.khkgears.co.jp/gear_technology/) |
+| 방열판 핀 효율 | 이론식만 참고해 자체 재계산 | [MIT](https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node128.html) |
+| 병목 공명 주파수 | 이론식만 참고해 자체 재계산 | [UNSW Physics](https://www.phys.unsw.edu.au/jw/Helmholtz.html) |
+| 층류 관의 입구 발달 길이 | 이론식만 참고해 자체 재계산 | [ASME](https://doi.org/10.1115/1.2063088) |
+| 틈 회절 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-3](https://openstax.org/books/university-physics-volume-3/pages/4-1-single-slit-diffraction) |
+| 두 점원 간섭 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-1](https://openstax.org/books/university-physics-volume-1/pages/16-5-interference-of-waves) |
+| 수면파 굴절 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-1](https://openstax.org/books/university-physics-volume-1/pages/16-5-interference-of-waves) |
+| 지표면파 | 이론식만 참고해 자체 재계산 | [USGS](https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes) |
+
+| 엔진 | 검증 기준 | 기준표·테스트 수 |
+| --- | --- | --- |
+| Survey 계측 엔진 17종(wave·energy·matter·interface·ecology·atmosphere·phase·reaction·life·climate·stellar·molecule·geo·astro·structures·utility·signals) | 기준 입력 252세트(기본 219·확장 33), 0이 아닌 기대값 대비 최대 상대 오차 약 3.86 × 10⁻⁶ | [basic.json](Docs/Prep/stage9f/reference_cases/basic.json) · [expansion.json](Docs/Prep/stage9f/reference_cases/expansion.json) · [Stage9FTests](Assets/OmniLab/Tests/EditMode/Stage9FTests.cs) 336개 |
+| 9-F 실험 84개 | 검증·결정성·스냅샷·가이드 checkpoint | [EngineDraftExperimentsTests](Assets/OmniLab/Tests/EditMode/EngineDraftExperimentsTests.cs) |

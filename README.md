@@ -12,15 +12,15 @@ OmniLab은 Windows에서 실행하는 3D 가상 과학 실험실입니다.\
 
 ## 다운로드
 
-**최신 릴리스: [v1.5.0 다운로드](https://github.com/XKV7/OmniLab-release/releases/tag/v1.5.0)**
+**최신 릴리스: [v1.6.0 다운로드](https://github.com/XKV7/OmniLab-release/releases/tag/v1.6.0)**
 
-1. 위 링크(또는 이 저장소의 **Releases**)에서 **v1.5.0** 릴리스를 엽니다.
+1. 위 링크(또는 이 저장소의 **Releases**)에서 **v1.6.0** 릴리스를 엽니다.
 2. **Assets**에서 둘 중 하나를 받습니다.
-   - 설치형 `OmniLab-1.5.0-win-x64-setup.exe`(약 79 MB)
-   - 포터블 `OmniLab-1.5.0-win-x64-portable.zip`(약 100 MB)
+   - 설치형 `OmniLab-1.6.0-win-x64-setup.exe`(약 79 MB)
+   - 포터블 `OmniLab-1.6.0-win-x64-portable.zip`(약 100 MB)
 3. 실행하기 전에 PowerShell에서 `Get-FileHash -Algorithm SHA256 <받은 파일 경로>`를 실행합니다. 결과가 릴리스 노트의 SHA-256 값과 같은지 확인합니다.
 
-[v1.5.0 릴리스 노트](RELEASE_NOTES_v1.5.md) · [v1.4.0 릴리스 노트](RELEASE_NOTES_v1.4.md) · [v1.3.0 릴리스 노트](RELEASE_NOTES_v1.3.md) · [v1.2.0 릴리스 노트](RELEASE_NOTES_v1.2.md) · [v1.1.0 릴리스 노트](RELEASE_NOTES_v1.1.md) · [v1.0 릴리스 노트](RELEASE_NOTES_v1.0.md)
+[v1.6.0 릴리스 노트](RELEASE_NOTES_v1.6.md) · [v1.5.0 릴리스 노트](RELEASE_NOTES_v1.5.md) · [v1.4.0 릴리스 노트](RELEASE_NOTES_v1.4.md) · [v1.3.0 릴리스 노트](RELEASE_NOTES_v1.3.md) · [v1.2.0 릴리스 노트](RELEASE_NOTES_v1.2.md) · [v1.1.0 릴리스 노트](RELEASE_NOTES_v1.1.md) · [v1.0 릴리스 노트](RELEASE_NOTES_v1.0.md)
 
 ## 최소 사양
 
