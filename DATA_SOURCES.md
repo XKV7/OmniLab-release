@@ -196,3 +196,51 @@
 | Inheritance·EcosystemFlux·MaterialResponse·WaveObservation·EnergyBalance | 기준 입력 81개, 계측값 195개(실제 최대 상대 오차 4.52 × 10⁻¹⁰, 영점은 정확한 0) | [cases.json](Docs/Prep/stage9d/reference_cases/cases.json) · [Stage9DTests](Assets/OmniLab/Tests/EditMode/Stage9DTests.cs) 107개 |
 | 음색 비교 청취 | 기본음만 ↔ 배음 섞음 합성 소리의 220·440 Hz 성분비 = 배음 상대 진폭(2 % 이내) | [Stage9DListenTests](Assets/OmniLab/Tests/EditMode/Stage9DListenTests.cs) |
 | 9-D 실험 26개 | 검증·결정성·스냅샷·가이드 checkpoint | [EngineDraftExperimentsTests](Assets/OmniLab/Tests/EditMode/EngineDraftExperimentsTests.cs) |
+
+## 지구 환경·천체·광선·힘·전자기 계면·원자 핵 모형(9-E)
+
+기준값은 아래 공개 자료의 원리·식을 모형 가정 아래 다시 계산한 값이다(Docs/Prep/stage9e/reference_cases/cases.json, 식·전제는 Sources.md). 원문 텍스트·그림·데이터 사본은 넣지 않았다. 해수면은 열팽창 성분만, 별의 연속 스펙트럼은 흑체 정점만 계산하는 등 좁은 수업 모형이며, 데이터가 필요한 항목의 입력은 교육용 가상 계측 범위다(실제 관측값으로 읽지 않는다). 확인일 2026-12-01.
+
+| 현상 | 적용 | 출처 |
+| --- | --- | --- |
+| 수소 원자 흡수선 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-3](https://openstax.org/books/university-physics-volume-3/pages/6-4-bohrs-model-of-the-hydrogen-atom) |
+| 핵 결합에너지 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-3](https://openstax.org/books/university-physics-volume-3/pages/10-2-nuclear-binding-energy) |
+| 우주배경복사 온도 변화 | 이론식만 참고해 자체 재계산 | [NASA](https://lambda.gsfc.nasa.gov/product/cobe/firas_monopole_spect.html) |
+| 빛의 가산 혼합 | 이론식만 참고해 자체 재계산 | [www.w3.org](https://www.w3.org/TR/2025/REC-WCAG21-20250506/relative-luminance.html) |
+| 허블 팽창 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-3](https://openstax.org/books/university-physics-volume-3/pages/11-6-the-big-bang) |
+| 밀도에 따른 층 분화 | 이론식만 참고해 자체 재계산 | [NOAA](https://oceanservice.noaa.gov/facts/upwelling.html) |
+| 확산 제한 전류 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-2](https://openstax.org/books/university-physics-volume-2/pages/16-summary) |
+| 다이오드 반파 정류 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-2](https://openstax.org/books/university-physics-volume-2/pages/16-summary) |
+| 전기 이중층 충전 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-2](https://openstax.org/books/university-physics-volume-2/pages/16-summary) |
+| 맴돌이 전류 제동 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-1](https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem) |
+| 진공 전자기파 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-2](https://openstax.org/books/university-physics-volume-2/pages/16-summary) |
+| 광섬유 입사 수용각 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-3](https://openstax.org/books/university-physics-volume-3/pages/1-4-total-internal-reflection) |
+| 얼음 알베도 되먹임 | 이론식만 참고해 자체 재계산 | [NOAA](https://oceanservice.noaa.gov/facts/upwelling.html) |
+| 수소 원자의 이온화 문턱 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-3](https://openstax.org/books/university-physics-volume-3/pages/6-4-bohrs-model-of-the-hydrogen-atom) |
+| 일과 운동 에너지 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-1](https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem) |
+| 발광 다이오드 점등 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-2](https://openstax.org/books/university-physics-volume-2/pages/16-summary) |
+| 날개 양력 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-1](https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem) |
+| 하층 공기의 신기루 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-3](https://openstax.org/books/university-physics-volume-3/pages/1-4-total-internal-reflection) |
+| 수소 1s 방사 확률 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-3](https://openstax.org/books/university-physics-volume-3/pages/8-2-the-hydrogen-atom) |
+| 전자기 에너지 흐름 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-2](https://openstax.org/books/university-physics-volume-2/pages/16-summary) |
+| 원시별 중력 수축 | 이론식만 참고해 자체 재계산 | [OpenStax astronomy-2e](https://openstax.org/books/astronomy-2e/pages/1-introduction) |
+| 방사성 연대 측정 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e/pages/21-3-radioactive-decay) |
+| 물방울의 무지개 분산 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-3](https://openstax.org/books/university-physics-volume-3/pages/1-4-total-internal-reflection) |
+| 적색거성의 반지름과 광도 | 이론식만 참고해 자체 재계산 | [OpenStax astronomy-2e](https://openstax.org/books/astronomy-2e/pages/18-4-the-h-r-diagram) |
+| 해수 열팽창과 해수면 | 이론식만 참고해 자체 재계산 | [NOAA](https://oceanservice.noaa.gov/facts/upwelling.html) |
+| 계절 일사와 태양 고도 | 이론식만 참고해 자체 재계산 | [NOAA](https://oceanservice.noaa.gov/facts/upwelling.html) |
+| 표면파 도달 지연 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-3](https://openstax.org/books/university-physics-volume-3/pages/1-4-total-internal-reflection) |
+| 별 자전의 도플러 선폭 | 이론식만 참고해 자체 재계산 | [OpenStax astronomy-2e](https://openstax.org/books/astronomy-2e/pages/1-introduction) |
+| 별의 연속 스펙트럼 | 이론식만 참고해 자체 재계산 | [OpenStax astronomy-2e](https://openstax.org/books/astronomy-2e/pages/5-2-the-electromagnetic-spectrum) |
+| 열염 밀도차 | 이론식만 참고해 자체 재계산 | [NOAA](https://oceanservice.noaa.gov/facts/upwelling.html) |
+| 얇은 막의 반사 간섭 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-3](https://openstax.org/books/university-physics-volume-3/pages/3-4-interference-in-thin-films) |
+| 에크만 수송과 연안 용승 | 이론식만 참고해 자체 재계산 | [NOAA](https://oceanservice.noaa.gov/facts/upwelling.html) |
+| 백색왜성 냉각과 광도 | 이론식만 참고해 자체 재계산 | [OpenStax astronomy-2e](https://openstax.org/books/astronomy-2e/pages/18-4-the-h-r-diagram) |
+| 정상 제만 분리 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-3](https://openstax.org/books/university-physics-volume-3/pages/10-2-nuclear-binding-energy) |
+
+| 엔진 | 검증 기준 | 기준표·테스트 수 |
+| --- | --- | --- |
+| EarthExchange·StellarSurvey·RayObservation·ForceResponse·FieldReadout·AtomicReadout | 기준 입력 102개, 계측값 111개(실제 최대 상대 오차 약 2.10 × 10⁻⁷, 영점은 정확한 0) | [cases.json](Docs/Prep/stage9e/reference_cases/cases.json) · [Stage9ETests](Assets/OmniLab/Tests/EditMode/Stage9ETests.cs) |
+| 9-E 실험 34개 | 검증·결정성·스냅샷·가이드 checkpoint | [EngineDraftExperimentsTests](Assets/OmniLab/Tests/EditMode/EngineDraftExperimentsTests.cs) |
+
+현상 지도 확장 후보 310개(Docs/Prep/stage9e/Map_Expansion.md)는 법칙·필요 데이터·난이도만 적은 목록이다. 아직 계산·데이터를 쓰지 않으므로 출처 행이 없다(구현할 때 현상별로 추가).
