@@ -340,3 +340,82 @@
 | --- | --- | --- |
 | Survey 계측 엔진 17종(wave·energy·matter·interface·ecology·atmosphere·phase·reaction·life·climate·stellar·molecule·geo·astro·structures·utility·signals) | 기준 입력 252세트(기본 219·확장 33), 0이 아닌 기대값 대비 최대 상대 오차 약 3.86 × 10⁻⁶ | [basic.json](Docs/Prep/stage9f/reference_cases/basic.json) · [expansion.json](Docs/Prep/stage9f/reference_cases/expansion.json) · [Stage9FTests](Assets/OmniLab/Tests/EditMode/Stage9FTests.cs) 336개 |
 | 9-F 실험 84개 | 검증·결정성·스냅샷·가이드 checkpoint | [EngineDraftExperimentsTests](Assets/OmniLab/Tests/EditMode/EngineDraftExperimentsTests.cs) |
+
+## 기본 지도 보강 19개·확장 지도 48개 계측 모형(9-G)
+
+9-F에서 부분이던 기본 지도 18개 현상을 보강했다(예: 얼음–알베도는 얼음 면적과 복사 수지의 시간 변화, 구름·지형성 강수·전선은 응결 뒤 물 분배, 풍화는 면적과 질량의 시간 변화). ENSO는 가상 수온–열약층 결합 진동자(정규화 시간)로 부분 계측만 더했다. 확장 지도는 구조·기계 10, 유체·여과 9, 열·에너지 7, 음향 6, 광학 4, 회로 12개다. 기준값은 아래 공개 자료의 원리·식을 모형 가정 아래 다시 계산한 값이다(Docs/Prep/stage9g/reference_cases, 전제는 Docs/Prep/stage9g/coverage_*.json의 scope와 각 실험 JSON 설명). 원문 텍스트·그림·데이터 사본은 넣지 않았다. 입력 일부는 교육용 가상 계측 범위다. 확장 48개는 실험 초안이 내부 후보 목록만 가리켜 외부 원리 출처가 비어 있다 — Codex 후속 과제로 출처를 채운다. 확인일 2026-12-02.
+
+| 현상 | 적용 | 출처 |
+| --- | --- | --- |
+| 디지털 음원의 앨리어싱 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 카디오이드 마이크 지향성 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 열린 관의 끝 보정 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 1/4파장 흡음관 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 직육면체 방의 저음 공진 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 방의 잔향 시간 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 유기 첨가 반응 | 이론식만 참고해 자체 재계산 | [OpenStax organic-chemistry](https://openstax.org/books/organic-chemistry/pages/7-7-preparing-alkenes-a-preview-of-elimination-reactions) |
+| 구름 형성 | 이론식만 참고해 자체 재계산 | [NASA](https://science.nasa.gov/climate-change/faq/) |
+| 습윤 부식 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e/pages/17-6-corrosion) |
+| 강자성체 자화 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-2](https://openstax.org/books/university-physics-volume-2/pages/12-7-magnetism-in-matter) |
+| 전선과 강수 | 이론식만 참고해 자체 재계산 | [NOAA National Weather Service](https://www.weather.gov/jetstream/fronts) |
+| 수소 결합 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces) |
+| 충전지 삽입 반응 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e/pages/17-5-batteries-and-fuel-cells) |
+| 자기 이력 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-2](https://openstax.org/books/university-physics-volume-2/pages/12-7-magnetism-in-matter) |
+| 세포 소기관의 물질 이동 | 이론식만 참고해 자체 재계산 | [OpenStax biology-2e](https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins) |
+| 부동태화 | 이론식만 참고해 자체 재계산 | [IUPAC Gold Book](https://goldbook.iupac.org/terms/view/P04448) |
+| 원소의 주기적 성질 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-atoms-first-2e](https://openstax.org/books/chemistry-atoms-first-2e/pages/3-5-periodic-variations-in-element-properties) |
+| 지표면파 | 이론식만 참고해 자체 재계산 | [USGS](https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes) |
+| 이상 강압 변환기의 듀티 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 커패시터의 손실 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 코일에 저장된 에너지 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 모터 역기전력 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 노턴 전류 분배 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 포토다이오드 광전류 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| PWM 밝기 평균 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| RC 고역 필터 위상 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 직렬 공진의 대역폭 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 테브난 단자 등가 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 전송선 종단 반사 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 전압 분배기의 계기 부하 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 공유 결합 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding) |
+| 얼음–알베도 되먹임 | 이론식만 참고해 자체 재계산 | [NASA](https://science.nasa.gov/climate-change/faq/) |
+| 지형성 강수 | 이론식만 참고해 자체 재계산 | [NASA](https://science.nasa.gov/climate-change/faq/) |
+| 용매화 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e/pages/11-1-the-dissolution-process) |
+| 방사성 추적자의 분포 | 이론식만 참고해 자체 재계산 | [U.S. DOE OSTI](https://www.osti.gov/biblio/4388130) |
+| 화학 풍화 | 이론식만 참고해 자체 재계산 | [USGS](https://www.usgs.gov/special-topics/water-science-school/science/erosion-and-weathering) |
+| 엘니뇨–남방진동 | 가상 선형 충전 진동자로 자체 계산(정규화 시간) — 외부 출처 없음(확인 필요) | [보류 검토](Docs/Prep/stage9f/Deferred.md) |
+| 개수로 상류·사류 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 관 엘보 손실 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 종이 속 잉크 침투 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 교반 탱크 유동 영역 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 굽지 않은 관의 압력 손실 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 여과층 압력강하 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 순환 펌프 효율 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 침전조 입자 제거 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 비눗방울 압력차 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 카메라 피사계 심도 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 사진 노출과 조리개 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 물 표면의 브루스터 각 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 현미경 개구수 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 로프 감기와 장력 증폭 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 가는 기둥 좌굴 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 탄성 부품 직렬 변위 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 복합 판의 무게중심 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 막대 진자의 주기 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 힘 센서 충격량 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 나사의 힘 증폭 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 회전축 이동과 관성 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 바퀴의 구름 저항 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 노면 진동 전달률 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 열교환기 대수평균 온도차 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 이상 히트펌프 성능 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 벽체 주기 온도의 침투 깊이 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 실내 온도의 열용량 지연 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 냉장고 문 열림 부하 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 복층 벽 단열 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+| 창호 열관류율 | 표준 교과·공학 식으로 자체 계산 — 실험 초안에 외부 출처 없음(확인 필요) | [후보 목록](Docs/Prep/stage9e/Map_Expansion.md) |
+
+| 엔진 | 검증 기준 | 기준표·테스트 수 |
+| --- | --- | --- |
+| Survey G 계측 엔진 9종(basic·climate·deferred·structures·fluids·thermal·acoustics·optics·circuits) | 이론 기준 201건, 수지 검증 6건 | [reference_cases](Docs/Prep/stage9g/reference_cases) · [Stage9GTests](Assets/OmniLab/Tests/EditMode/Stage9GTests.cs) 274개 |
+| 9-G 실험 67개 | 검증·결정성·스냅샷·가이드 checkpoint | [EngineDraftExperimentsTests](Assets/OmniLab/Tests/EditMode/EngineDraftExperimentsTests.cs) |
