@@ -157,3 +157,42 @@
 | Materials2 | 충전율·브래그 각·고무 응력·혼합 법칙·반도체 활성화 인자 | [materials2.json](Docs/Prep/stage9c/reference_cases/materials2.json) · 50개 |
 | Wave9C | 반사·굴절·간섭·회절·펄스 | [wave9c.json](Docs/Prep/stage9c/reference_cases/wave9c.json) · 50개 |
 | 9-C 실험 20개 | 검증·결정성·스냅샷·가이드 checkpoint | [Stage9CTests](Assets/OmniLab/Tests/EditMode/Stage9CTests.cs) · [EngineDraftExperimentsTests](Assets/OmniLab/Tests/EditMode/EngineDraftExperimentsTests.cs) |
+
+## 유전·생태 흐름·물질 응답·파형·에너지 평형 모형(9-D)
+
+기준값은 아래 공개 자료의 원리·식을 모형 가정 아래 다시 계산한 값이다(Docs/Prep/stage9d/reference_cases/cases.json, 대표 계산은 Sources.md). 원문 텍스트·그림·데이터 사본은 넣지 않았다. 반응은 물질 정체를 부여하지 않은 가상 A/B 모형이고, 용해도·휘발도·쌍극자·항복 응력·생산량·교환 상수·궤도 값은 교육용 가상 입력이다. 확인일 2026-12-01.
+
+| 현상 | 적용 | 출처 |
+| --- | --- | --- |
+| 감수 분열의 염색체 비분리 | 이론식만 참고해 자체 재계산 | [OpenStax biology-2e](https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders) |
+| 연관 유전과 재조합 | 이론식만 참고해 자체 재계산 | [OpenStax biology-2e](https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage) |
+| 공동 우성 | 이론식만 참고해 자체 재계산 | [OpenStax biology-2e](https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits) |
+| 불완전 우성 | 이론식만 참고해 자체 재계산 | [OpenStax biology-2e](https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits) |
+| X 염색체 연관 열성 유전 | 이론식만 참고해 자체 재계산 | [OpenStax biology-2e](https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits) |
+| 가계도로 열성 형질 추론 | 이론식만 참고해 자체 재계산 | [OpenStax biology-2e](https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance) |
+| 유전적 부동의 세대별 분산 | 이론식만 참고해 자체 재계산 | [OpenStax biology-2e](https://openstax.org/books/biology-2e/pages/19-1-population-evolution) |
+| DNA 반보존 복제의 밀도 띠 | 이론식만 참고해 자체 재계산 | [OpenStax biology-2e](https://openstax.org/books/biology-2e/pages/14-3-basics-of-dna-replication) |
+| 생태계 순일차생산량 | 이론식만 참고해 자체 재계산 | [OpenStax biology-2e](https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems) |
+| 종간 경쟁과 개체군 성장 | 이론식만 참고해 자체 재계산 | [OpenStax biology-2e](https://openstax.org/books/biology-2e/pages/45-6-community-ecology) |
+| 먹이망 두 갈래의 에너지 흐름 | 이론식만 참고해 자체 재계산 | [OpenStax biology-2e](https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems) |
+| 폐쇄 생태계의 영양염 순환 | 이론식만 참고해 자체 재계산 | [OpenStax biology-2e](https://openstax.org/books/biology-2e/pages/46-3-biogeochemical-cycles) |
+| 냉각에 따른 결정화 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e/pages/11-3-solubility) |
+| 온도별 용해도 곡선 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e/pages/11-3-solubility) |
+| 이성분계의 증류 분리 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e/pages/11-4-colligative-properties) |
+| 결합각과 분자 극성 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity) |
+| 인장 항복과 잔류 변형 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-1](https://openstax.org/books/university-physics-volume-1/pages/12-4-elasticity-and-plasticity) |
+| 배음이 파형에 만드는 음색 차이 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-1](https://openstax.org/books/university-physics-volume-1/pages/17-4-normal-modes-of-a-standing-sound-wave) |
+| 유한 수심 수면파의 분산 | 이론식만 참고해 자체 재계산 | [MIT OCW, The Physics of Waves](https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/ef731c1b91d77a6db003f6c27e300d25_MIT8_03SCF16_Textbook.pdf) |
+| 외계 행성의 별 시선속도 곡선 | 이론식만 참고해 자체 재계산 | [OpenStax astronomy-2e](https://openstax.org/books/astronomy-2e/pages/21-4-planets-beyond-the-solar-system-search-and-discovery) |
+| 식쌍성의 중심 통과 광도곡선 | 이론식만 참고해 자체 재계산 | [OpenStax astronomy-2e](https://openstax.org/books/astronomy-2e/pages/18-2-measuring-stellar-masses) |
+| 헤스 법칙과 반응 경로 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e/pages/5-3-enthalpy) |
+| 가역 반응의 동적 평형 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e/pages/13-1-chemical-equilibria) |
+| A 추가에 따른 평형 이동 | 이론식만 참고해 자체 재계산 | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle) |
+| 저항의 줄 열 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-2](https://openstax.org/books/university-physics-volume-2/pages/9-5-electrical-energy-and-power) |
+| 평판의 정상 온도장과 열전도 | 이론식만 참고해 자체 재계산 | [OpenStax university-physics-volume-2](https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer) |
+
+| 엔진 | 검증 기준 | 기준표·테스트 수 |
+| --- | --- | --- |
+| Inheritance·EcosystemFlux·MaterialResponse·WaveObservation·EnergyBalance | 기준 입력 81개, 계측값 195개(실제 최대 상대 오차 4.52 × 10⁻¹⁰, 영점은 정확한 0) | [cases.json](Docs/Prep/stage9d/reference_cases/cases.json) · [Stage9DTests](Assets/OmniLab/Tests/EditMode/Stage9DTests.cs) 107개 |
+| 음색 비교 청취 | 기본음만 ↔ 배음 섞음 합성 소리의 220·440 Hz 성분비 = 배음 상대 진폭(2 % 이내) | [Stage9DListenTests](Assets/OmniLab/Tests/EditMode/Stage9DListenTests.cs) |
+| 9-D 실험 26개 | 검증·결정성·스냅샷·가이드 checkpoint | [EngineDraftExperimentsTests](Assets/OmniLab/Tests/EditMode/EngineDraftExperimentsTests.cs) |
