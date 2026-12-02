@@ -421,7 +421,7 @@
 | 9-G 실험 67개 | 검증·결정성·스냅샷·가이드 checkpoint | [EngineDraftExperimentsTests](Assets/OmniLab/Tests/EditMode/EngineDraftExperimentsTests.cs) |
 
 <!-- 9H:BEGIN -->
-## 확장 지도 화학·전기화학 40개 계측 모형(9-H, Claude)
+## 확장 지도 화학·전기화학·생물·지구·천문 100개 계측 모형(9-H, Claude)
 
 확장 지도의 화학·전기화학·생물·지구·천문 미지원 현상을 교육용 해석 모형(survey_h_* 엔진, 현상당 실험 1개)으로 구현했다. 아래 공개 자료의 원리·식만 참고해 자체 계산했고 원문 텍스트·그림·데이터 사본은 넣지 않았다. 입력값은 교육용 대표값(가상 시료·계측)이며 각 실험 JSON 설명에 전제를 적었다. 기준값은 엔진과 따로 Python으로 계산했고(시간 변화는 RK4, 음함수는 이분법, 적분은 심프슨·면적분) 교과서 대표값 앵커를 더했다(Docs/Prep/stage9h/reference_cases). 확인일 2026-12-02.
 
@@ -467,10 +467,73 @@
 | 선택성 막의 가역 전압 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
 | 전기투석 염 이동 효율 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
 | 슈퍼커패시터 사용 가능 에너지 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) · [OpenStax university-physics-volume-2](https://openstax.org/books/university-physics-volume-2) |
+| 잎 경계층 수증기 전달 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax biology-2e](https://openstax.org/books/biology-2e) |
+| 숲의 잎 면적과 광 감쇠 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax biology-2e](https://openstax.org/books/biology-2e) |
+| 식물 줄기의 물 퍼텐셜 강하 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax biology-2e](https://openstax.org/books/biology-2e) |
+| 발아까지 적산 온도 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax biology-2e](https://openstax.org/books/biology-2e) |
+| 가상 꽃가루 침강 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax biology-2e](https://openstax.org/books/biology-2e) |
+| 햇빛 속 잎 온도 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax biology-2e](https://openstax.org/books/biology-2e) |
+| 수조 조류의 깊이별 빛 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax biology-2e](https://openstax.org/books/biology-2e) |
+| 동물 질량과 기초대사 상관 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax biology-2e](https://openstax.org/books/biology-2e) |
+| 표지 재포획 개체수 추정 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax biology-2e](https://openstax.org/books/biology-2e) |
+| 면적과 종수 관계 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax biology-2e](https://openstax.org/books/biology-2e) |
+| 섬 종수의 평형 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax biology-2e](https://openstax.org/books/biology-2e) |
+| 서식지 점유 평형 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax biology-2e](https://openstax.org/books/biology-2e) |
+| 연령별 생존곡선 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax biology-2e](https://openstax.org/books/biology-2e) |
+| 연령 구조의 개체군 성장 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax biology-2e](https://openstax.org/books/biology-2e) |
+| 먹이 밀도와 포식 섭취 포화 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax biology-2e](https://openstax.org/books/biology-2e) |
+| 뿌리 굴수성의 각도 변화 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax biology-2e](https://openstax.org/books/biology-2e) |
+| 기공 응답 시간 지연 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax biology-2e](https://openstax.org/books/biology-2e) |
+| 줄기의 굴광 방향 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax biology-2e](https://openstax.org/books/biology-2e) |
+| 잎차례의 분기각 패턴 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax biology-2e](https://openstax.org/books/biology-2e) |
+| 연못 바닥의 산소 수지 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax biology-2e](https://openstax.org/books/biology-2e) |
+| 우물 양수의 수위 저하 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [USGS](https://www.usgs.gov/special-topics/water-science-school) |
+| 도시 유역의 첨두 유출 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [USGS](https://www.usgs.gov/special-topics/water-science-school) |
+| 토양 침윤 전선 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [USGS](https://www.usgs.gov/special-topics/water-science-school) |
+| 비가 그친 뒤 하천 유량 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [USGS](https://www.usgs.gov/special-topics/water-science-school) |
+| 연안 지하수 염수 경계 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [USGS](https://www.usgs.gov/special-topics/water-science-school) |
+| 저류지 유출 지연 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [USGS](https://www.usgs.gov/special-topics/water-science-school) |
+| 하천 부유사 이동량 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [USGS](https://www.usgs.gov/special-topics/water-science-school) |
+| 모래 입자 이동 개시 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [USGS](https://www.usgs.gov/special-topics/water-science-school) · [OpenStax university-physics-volume-1](https://openstax.org/books/university-physics-volume-1) |
+| 해안 접근 파고 변화 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [NOAA Ocean Service](https://oceanservice.noaa.gov/education/tutorial_tides/) · [OpenStax university-physics-volume-1](https://openstax.org/books/university-physics-volume-1) |
+| 분조 합성의 조석곡선 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [NOAA Ocean Service](https://oceanservice.noaa.gov/education/tutorial_tides/) |
+| 쇄파대 평균 수면 상승 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [NOAA Ocean Service](https://oceanservice.noaa.gov/education/tutorial_tides/) · [OpenStax university-physics-volume-1](https://openstax.org/books/university-physics-volume-1) |
+| 호수 수온약층의 안정 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [USGS](https://www.usgs.gov/special-topics/water-science-school) |
+| 바람에 따른 지각 온도 지수 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [NOAA National Weather Service](https://www.weather.gov/safety/cold-wind-chill-chart) |
+| 공기층의 온위 비교 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax university-physics-volume-1](https://openstax.org/books/university-physics-volume-1) |
+| 도시 표면 열수지 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax university-physics-volume-1](https://openstax.org/books/university-physics-volume-1) |
+| 가상 추적자의 실외 희석 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax university-physics-volume-1](https://openstax.org/books/university-physics-volume-1) |
+| 빙하 축적과 소모 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [USGS](https://www.usgs.gov/special-topics/water-science-school) |
+| 빙하 하중 제거 뒤 융기 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [USGS](https://www.usgs.gov/special-topics/water-science-school) |
+| 산 아래 지각 뿌리 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [USGS](https://www.usgs.gov/programs/earthquake-hazards) |
+| 굴절파 초기 도달시간 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [USGS](https://www.usgs.gov/programs/earthquake-hazards) |
+| 각지름과 실제 크기 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax astronomy-2e](https://openstax.org/books/astronomy-2e) |
+| 겉보기 등급과 광량비 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax astronomy-2e](https://openstax.org/books/astronomy-2e) |
+| 거리 지수로 거리 추정 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax astronomy-2e](https://openstax.org/books/astronomy-2e) |
+| 성간 먼지와 색초과 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax astronomy-2e](https://openstax.org/books/astronomy-2e) |
+| 세페이드 변광성 거리 사다리 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax astronomy-2e](https://openstax.org/books/astronomy-2e) |
+| 성단의 주계열 이탈점 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax astronomy-2e](https://openstax.org/books/astronomy-2e) |
+| 주계열 질량과 광도 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax astronomy-2e](https://openstax.org/books/astronomy-2e) |
+| 행성 궤도의 항성 플럭스 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax astronomy-2e](https://openstax.org/books/astronomy-2e) |
+| 행성의 단순 복사평형 온도 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax astronomy-2e](https://openstax.org/books/astronomy-2e) |
+| 궤도 주기의 정수비 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax astronomy-2e](https://openstax.org/books/astronomy-2e) |
+| 가장자리 어두워짐과 통과 깊이 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax astronomy-2e](https://openstax.org/books/astronomy-2e) |
+| 중심 통과의 유지 시간 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax astronomy-2e](https://openstax.org/books/astronomy-2e) |
+| 위성의 조석 변형 한계 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax astronomy-2e](https://openstax.org/books/astronomy-2e) |
+| 행성의 중력 영향권 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax astronomy-2e](https://openstax.org/books/astronomy-2e) |
+| 항성의 위치 흔들림 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax astronomy-2e](https://openstax.org/books/astronomy-2e) |
+| 행성의 위상 광도 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax astronomy-2e](https://openstax.org/books/astronomy-2e) |
+| 망원경 집광력의 면적비 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax astronomy-2e](https://openstax.org/books/astronomy-2e) |
+| 천체 관측의 배경 잡음 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax astronomy-2e](https://openstax.org/books/astronomy-2e) |
+| 고도에 따른 대기 소광 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax astronomy-2e](https://openstax.org/books/astronomy-2e) |
+| 유성 복사점 원근 패턴 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax astronomy-2e](https://openstax.org/books/astronomy-2e) |
 
 | 엔진 | 검증 기준 | 기준표·테스트 수 |
 | --- | --- | --- |
 | survey_h_chem(화학) | Python 별도 계산 46건 + 교과서 앵커 18건 | [reference_cases/chem.json](Docs/Prep/stage9h/reference_cases/chem.json) · [Stage9HTests](Assets/OmniLab/Tests/EditMode/Stage9HTests.cs) |
 | survey_h_echem(전기화학) | Python 별도 계산 48건 + 교과서 앵커 21건 | [reference_cases/echem.json](Docs/Prep/stage9h/reference_cases/echem.json) · [Stage9HTests](Assets/OmniLab/Tests/EditMode/Stage9HTests.cs) |
-| 9-H 실험 40개 | 검증·결정성·스냅샷·가이드 checkpoint | [EngineDraftExperimentsTests](Assets/OmniLab/Tests/EditMode/EngineDraftExperimentsTests.cs) |
+| survey_h_bio(생물) | Python 별도 계산 56건 + 교과서 앵커 21건 | [reference_cases/bio.json](Docs/Prep/stage9h/reference_cases/bio.json) · [Stage9HTests](Assets/OmniLab/Tests/EditMode/Stage9HTests.cs) |
+| survey_h_earth(지구) | Python 별도 계산 54건 + 교과서 앵커 18건 | [reference_cases/earth.json](Docs/Prep/stage9h/reference_cases/earth.json) · [Stage9HTests](Assets/OmniLab/Tests/EditMode/Stage9HTests.cs) |
+| survey_h_astro(천문) | Python 별도 계산 42건 + 교과서 앵커 22건 | [reference_cases/astro.json](Docs/Prep/stage9h/reference_cases/astro.json) · [Stage9HTests](Assets/OmniLab/Tests/EditMode/Stage9HTests.cs) |
+| 9-H 실험 100개 | 검증·결정성·스냅샷·가이드 checkpoint | [EngineDraftExperimentsTests](Assets/OmniLab/Tests/EditMode/EngineDraftExperimentsTests.cs) |
 <!-- 9H:END -->

@@ -1040,9 +1040,16 @@ JSON 출처 필드와 엔진 보고서에 남은 참고 링크를 파일별로 �
 | 9-H https://openstax.org/books/chemistry-2e | <https://openstax.org/books/chemistry-2e> | OpenStax / Rice University | CC BY 4.0(확인 필요) | [Docs/Prep/stage9h/README.md](Docs/Prep/stage9h/README.md) | 9-H: 이론식만 참고해 자체 재계산(텍스트·그림·데이터 사본 없음) |
 | 9-H https://www.usgs.gov/special-topics/water-science-school/science/hardness-water | <https://www.usgs.gov/special-topics/water-science-school/science/hardness-water> | USGS (미국 정부 저작물) | 퍼블릭 도메인(미국 연방 정부 저작물, 확인 필요) | [Docs/Prep/stage9h/README.md](Docs/Prep/stage9h/README.md) | 9-H: 이론식만 참고해 자체 재계산(텍스트·그림·데이터 사본 없음) |
 | 9-H https://openstax.org/books/university-physics-volume-2 | <https://openstax.org/books/university-physics-volume-2> | OpenStax / Rice University | CC BY 4.0(확인 필요) | [Docs/Prep/stage9h/README.md](Docs/Prep/stage9h/README.md) | 9-H: 이론식만 참고해 자체 재계산(텍스트·그림·데이터 사본 없음) |
+| 9-H https://openstax.org/books/biology-2e | <https://openstax.org/books/biology-2e> | OpenStax / Rice University | CC BY 4.0(확인 필요) | [Docs/Prep/stage9h/README.md](Docs/Prep/stage9h/README.md) | 9-H: 이론식만 참고해 자체 재계산(텍스트·그림·데이터 사본 없음) |
+| 9-H https://www.usgs.gov/special-topics/water-science-school | <https://www.usgs.gov/special-topics/water-science-school> | USGS (미국 정부 저작물) | 퍼블릭 도메인(미국 연방 정부 저작물, 확인 필요) | [Docs/Prep/stage9h/README.md](Docs/Prep/stage9h/README.md) | 9-H: 이론식만 참고해 자체 재계산(텍스트·그림·데이터 사본 없음) |
+| 9-H https://openstax.org/books/university-physics-volume-1 | <https://openstax.org/books/university-physics-volume-1> | OpenStax / Rice University | CC BY 4.0(확인 필요) | [Docs/Prep/stage9h/README.md](Docs/Prep/stage9h/README.md) | 9-H: 이론식만 참고해 자체 재계산(텍스트·그림·데이터 사본 없음) |
+| 9-H https://oceanservice.noaa.gov/education/tutorial_tides/ | <https://oceanservice.noaa.gov/education/tutorial_tides/> | NOAA (미국 정부 저작물) | 퍼블릭 도메인(미국 연방 정부 저작물, 확인 필요) | [Docs/Prep/stage9h/README.md](Docs/Prep/stage9h/README.md) | 9-H: 이론식만 참고해 자체 재계산(텍스트·그림·데이터 사본 없음) |
+| 9-H https://www.weather.gov/safety/cold-wind-chill-chart | <https://www.weather.gov/safety/cold-wind-chill-chart> | NOAA (미국 정부 저작물) | 퍼블릭 도메인(미국 연방 정부 저작물, 확인 필요) | [Docs/Prep/stage9h/README.md](Docs/Prep/stage9h/README.md) | 9-H: 이론식만 참고해 자체 재계산(텍스트·그림·데이터 사본 없음) |
+| 9-H https://www.usgs.gov/programs/earthquake-hazards | <https://www.usgs.gov/programs/earthquake-hazards> | USGS (미국 정부 저작물) | 퍼블릭 도메인(미국 연방 정부 저작물, 확인 필요) | [Docs/Prep/stage9h/README.md](Docs/Prep/stage9h/README.md) | 9-H: 이론식만 참고해 자체 재계산(텍스트·그림·데이터 사본 없음) |
+| 9-H https://openstax.org/books/astronomy-2e | <https://openstax.org/books/astronomy-2e> | OpenStax / Rice University | CC BY 4.0(확인 필요) | [Docs/Prep/stage9h/README.md](Docs/Prep/stage9h/README.md) | 9-H: 이론식만 참고해 자체 재계산(텍스트·그림·데이터 사본 없음) |
 
 ## 확인 필요 목록
 
 - Noto Sans KR — Noto CJK Project Authors (배포본 저작권 문구 확인 필요).
-- 과학 자료 상세 목록 914건 — 각 항목의 원문 이용 조건. URL이나 저자가 빠진 항목은 판·문헌 식별 정보도 확인 필요.
+- 과학 자료 상세 목록 921건 — 각 항목의 원문 이용 조건. URL이나 저자가 빠진 항목은 판·문헌 식별 정보도 확인 필요.
 - Inno Setup — 배포 설치 파일을 생성한 정확한 도구 버전 확인 필요.
