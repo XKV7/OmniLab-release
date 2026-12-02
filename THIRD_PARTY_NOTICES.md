@@ -1037,9 +1037,12 @@ JSON 출처 필드와 엔진 보고서에 남은 참고 링크를 파일별로 �
 | 9-F https://doi.org/10.1115/1.2063088 | <https://doi.org/10.1115/1.2063088> | ASME | 저작권 문헌 — 식만 인용(확인 필요) | [Docs/Prep/stage9f/Report.md](Docs/Prep/stage9f/Report.md) | 9-F: 이론식만 참고해 자체 재계산(텍스트·그림·데이터 사본 없음) |
 | 9-F https://openstax.org/books/university-physics-volume-3/pages/4-1-single-slit-diffraction | <https://openstax.org/books/university-physics-volume-3/pages/4-1-single-slit-diffraction> | OpenStax / Rice University | 확인 필요 | [Docs/Prep/stage9f/Report.md](Docs/Prep/stage9f/Report.md) | 9-F: 이론식만 참고해 자체 재계산(텍스트·그림·데이터 사본 없음) |
 | 9-F https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes | <https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes> | USGS (미국 정부 저작물) | 퍼블릭 도메인(미국 연방 정부 저작물, 확인 필요) | [Docs/Prep/stage9f/Report.md](Docs/Prep/stage9f/Report.md) | 9-F: 이론식만 참고해 자체 재계산(텍스트·그림·데이터 사본 없음) |
+| 9-H https://openstax.org/books/chemistry-2e | <https://openstax.org/books/chemistry-2e> | OpenStax / Rice University | CC BY 4.0(확인 필요) | [Docs/Prep/stage9h/README.md](Docs/Prep/stage9h/README.md) | 9-H: 이론식만 참고해 자체 재계산(텍스트·그림·데이터 사본 없음) |
+| 9-H https://www.usgs.gov/special-topics/water-science-school/science/hardness-water | <https://www.usgs.gov/special-topics/water-science-school/science/hardness-water> | USGS (미국 정부 저작물) | 퍼블릭 도메인(미국 연방 정부 저작물, 확인 필요) | [Docs/Prep/stage9h/README.md](Docs/Prep/stage9h/README.md) | 9-H: 이론식만 참고해 자체 재계산(텍스트·그림·데이터 사본 없음) |
+| 9-H https://openstax.org/books/university-physics-volume-2 | <https://openstax.org/books/university-physics-volume-2> | OpenStax / Rice University | CC BY 4.0(확인 필요) | [Docs/Prep/stage9h/README.md](Docs/Prep/stage9h/README.md) | 9-H: 이론식만 참고해 자체 재계산(텍스트·그림·데이터 사본 없음) |
 
 ## 확인 필요 목록
 
 - Noto Sans KR — Noto CJK Project Authors (배포본 저작권 문구 확인 필요).
-- 과학 자료 상세 목록 911건 — 각 항목의 원문 이용 조건. URL이나 저자가 빠진 항목은 판·문헌 식별 정보도 확인 필요.
+- 과학 자료 상세 목록 914건 — 각 항목의 원문 이용 조건. URL이나 저자가 빠진 항목은 판·문헌 식별 정보도 확인 필요.
 - Inno Setup — 배포 설치 파일을 생성한 정확한 도구 버전 확인 필요.

@@ -419,3 +419,58 @@
 | --- | --- | --- |
 | Survey G 계측 엔진 9종(basic·climate·deferred·structures·fluids·thermal·acoustics·optics·circuits) | 이론 기준 201건, 수지 검증 6건 | [reference_cases](Docs/Prep/stage9g/reference_cases) · [Stage9GTests](Assets/OmniLab/Tests/EditMode/Stage9GTests.cs) 274개 |
 | 9-G 실험 67개 | 검증·결정성·스냅샷·가이드 checkpoint | [EngineDraftExperimentsTests](Assets/OmniLab/Tests/EditMode/EngineDraftExperimentsTests.cs) |
+
+<!-- 9H:BEGIN -->
+## 확장 지도 화학·전기화학 40개 계측 모형(9-H, Claude)
+
+확장 지도의 화학·전기화학·생물·지구·천문 미지원 현상을 교육용 해석 모형(survey_h_* 엔진, 현상당 실험 1개)으로 구현했다. 아래 공개 자료의 원리·식만 참고해 자체 계산했고 원문 텍스트·그림·데이터 사본은 넣지 않았다. 입력값은 교육용 대표값(가상 시료·계측)이며 각 실험 JSON 설명에 전제를 적었다. 기준값은 엔진과 따로 Python으로 계산했고(시간 변화는 RK4, 음함수는 이분법, 적분은 심프슨·면적분) 교과서 대표값 앵커를 더했다(Docs/Prep/stage9h/reference_cases). 확인일 2026-12-02.
+
+| 현상 | 적용 | 출처 |
+| --- | --- | --- |
+| 완충 용액의 소량 산 첨가 응답 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 이양성자산의 종 분율 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 지시약 산형·염기형 색비 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 탄산염의 완충 구간 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 이온 세기와 활동도 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 분배 추출의 여러 소량 분할 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 분리 띠의 이론단수 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 두 크로마토그래피 띠 분리도 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 분광 측정의 공바탕 보정 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 표준물질 첨가 역추정 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 혼합 색소의 흡광 스펙트럼 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 계면활성제의 임계 미셀 농도 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 세척액의 부착 일 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 식품 유화액의 크리밍 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 고분자 겔 팽윤률 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 물의 경도 환산 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) · [USGS](https://www.usgs.gov/special-topics/water-science-school/science/hardness-water) |
+| 활성탄의 단층 흡착 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 이온 교환 여과의 돌파점 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 결정 크기별 개수와 질량 분율 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 이상 혼합에서 화학 퍼텐셜 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 액간전위의 이동도 의존성 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 희석에 따른 몰전도도 변화 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 전도도 센서 셀 상수 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 차단 계면의 교류 위상 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) · [OpenStax university-physics-volume-2](https://openstax.org/books/university-physics-volume-2) |
+| 전하 전달 임피던스 반원 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) · [OpenStax university-physics-volume-2](https://openstax.org/books/university-physics-volume-2) |
+| 확산 계면의 주파수 스케일 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) · [OpenStax university-physics-volume-2](https://openstax.org/books/university-physics-volume-2) |
+| 축전지 잔량 적분 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 방전 종지전압과 가용 용량 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 직렬 셀의 용량 병목 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 충방전 왕복 효율 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 부하 종료 뒤 전압 회복 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 전지 온도의 집중 열모형 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 전기변색 투과율과 전하 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 기준 전극 드리프트 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 이상 pH 전극 감도 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 산소 센서의 가상 확산막 전류 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 고정 전하막 도넌 전위 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 선택성 막의 가역 전압 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 전기투석 염 이동 효율 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) |
+| 슈퍼커패시터 사용 가능 에너지 | 이론식만 참고해 자체 재계산(기준값 별도 계산·앵커) | [OpenStax chemistry-2e](https://openstax.org/books/chemistry-2e) · [OpenStax university-physics-volume-2](https://openstax.org/books/university-physics-volume-2) |
+
+| 엔진 | 검증 기준 | 기준표·테스트 수 |
+| --- | --- | --- |
+| survey_h_chem(화학) | Python 별도 계산 46건 + 교과서 앵커 18건 | [reference_cases/chem.json](Docs/Prep/stage9h/reference_cases/chem.json) · [Stage9HTests](Assets/OmniLab/Tests/EditMode/Stage9HTests.cs) |
+| survey_h_echem(전기화학) | Python 별도 계산 48건 + 교과서 앵커 21건 | [reference_cases/echem.json](Docs/Prep/stage9h/reference_cases/echem.json) · [Stage9HTests](Assets/OmniLab/Tests/EditMode/Stage9HTests.cs) |
+| 9-H 실험 40개 | 검증·결정성·스냅샷·가이드 checkpoint | [EngineDraftExperimentsTests](Assets/OmniLab/Tests/EditMode/EngineDraftExperimentsTests.cs) |
+<!-- 9H:END -->
