@@ -12,25 +12,25 @@ OmniLab은 Windows에서 실행하는 3D 가상 과학 실험실입니다.\
 
 ## 다운로드
 
-**최신 릴리스: [v3.0.0 다운로드](https://github.com/XKV7/OmniLab-release/releases/tag/v3.0.0)**
+**최신 릴리스: [v3.1.0 다운로드](https://github.com/XKV7/OmniLab-release/releases/tag/v3.1.0)**
 
-1. 위 링크(또는 이 저장소의 **Releases**)에서 **v3.0.0** 릴리스를 엽니다.
+1. 위 링크(또는 이 저장소의 **Releases**)에서 **v3.1.0** 릴리스를 엽니다.
 2. **Assets**에서 둘 중 하나를 받습니다.
-   - 설치형 `OmniLab-3.0.0-win-x64-setup.exe`(약 80 MB)
-   - 포터블 `OmniLab-3.0.0-win-x64-portable.zip`(약 102 MB)
+   - 설치형 `OmniLab-3.1.0-win-x64-setup.exe`(약 80 MB)
+   - 포터블 `OmniLab-3.1.0-win-x64-portable.zip`(약 102 MB)
 3. 실행하기 전에 PowerShell에서 `Get-FileHash -Algorithm SHA256 <받은 파일 경로>`를 실행합니다. 결과가 릴리스 노트의 SHA-256 값과 같은지 확인합니다.
 
-[v3.0.0 릴리스 노트](RELEASE_NOTES_v3.0.md) · [v1.9.0 릴리스 노트](RELEASE_NOTES_v1.9.md) · [v1.8.0 릴리스 노트](RELEASE_NOTES_v1.8.md) · [v1.7.0 릴리스 노트](RELEASE_NOTES_v1.7.md) · [v1.6.0 릴리스 노트](RELEASE_NOTES_v1.6.md) · [v1.5.0 릴리스 노트](RELEASE_NOTES_v1.5.md) · [v1.4.0 릴리스 노트](RELEASE_NOTES_v1.4.md) · [v1.3.0 릴리스 노트](RELEASE_NOTES_v1.3.md) · [v1.2.0 릴리스 노트](RELEASE_NOTES_v1.2.md) · [v1.1.0 릴리스 노트](RELEASE_NOTES_v1.1.md) · [v1.0 릴리스 노트](RELEASE_NOTES_v1.0.md)
+[v3.1.0 릴리스 노트](RELEASE_NOTES_v3.1.md) · [v3.0.0 릴리스 노트](RELEASE_NOTES_v3.0.md) · [v1.9.0 릴리스 노트](RELEASE_NOTES_v1.9.md) · [v1.8.0 릴리스 노트](RELEASE_NOTES_v1.8.md) · [v1.7.0 릴리스 노트](RELEASE_NOTES_v1.7.md) · [v1.6.0 릴리스 노트](RELEASE_NOTES_v1.6.md) · [v1.5.0 릴리스 노트](RELEASE_NOTES_v1.5.md) · [v1.4.0 릴리스 노트](RELEASE_NOTES_v1.4.md) · [v1.3.0 릴리스 노트](RELEASE_NOTES_v1.3.md) · [v1.2.0 릴리스 노트](RELEASE_NOTES_v1.2.md) · [v1.1.0 릴리스 노트](RELEASE_NOTES_v1.1.md) · [v1.0 릴리스 노트](RELEASE_NOTES_v1.0.md)
 
-## 실험의 깊이(v3.0.0, 엄격 기준)
+## 실험의 깊이(v3.1.0, 엄격 기준)
 
 현상 지도 702개를 아래 기준으로 판정했습니다. 승급은 1280×720 화면 두 시점 비교로 확인한 것만 했습니다.
 
 | 깊이 | 뜻 | 개수 |
 | --- | --- | ---: |
-| L3 실물 조합 | 실제 장비·시약·시료를 작업대에서 조립하면 현상 자체가 3D로 보임 | 91 (13.0 %) |
-| L2 3D 시뮬레이션 | 그 현상만의 3D 장면이 계산에 따라 움직임 | 132 (18.8 %) |
-| L1 계산기 | 공통 계측대 숫자·표·그래프 | 479 (68.2 %) |
+| L3 실물 조합 | 실제 장비·시약·시료를 작업대에서 조립하면 현상 자체가 3D로 보임 | 119 (17.0 %) |
+| L2 3D 시뮬레이션 | 그 현상만의 3D 장면이 계산에 따라 움직임 | 116 (16.5 %) |
+| L1 계산기 | 공통 계측대 숫자·표·그래프 | 467 (66.5 %) |
 
 ## 최소 사양
 
